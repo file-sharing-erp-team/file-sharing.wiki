@@ -58,6 +58,29 @@ Usage Example
 
 ![Example](http://github.com/file-sharing-erp-team/file-sharing/raw/main/images/usehttp_wiki.png)
 
+### Auth hook `useAuth()`
+
+`useAuth()` is a custom hook, which puts token and userId inside Local Storage. 
+Location: `src/context/hooks/auth.hook.js`
+
+#### About parameters 
+
+* `login` - function which puts current user data inside Local Storage 
+
+* `logout` - function which clears Local Storage
+
+* `token` - current user's token.
+
+* `userId` - current user's id.
+
+* `role` - current user's role (might be checked by server on any request).
+
+* `ready` - boolean var which is using for checking login process.
+
+
+
+
+
 
 
 
